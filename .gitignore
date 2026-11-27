@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+results/
+assignment3_results/
+*.csv
+*.parquet
+*.keras
+*.npz
+hepatitis_*_data.json
+training.json
+test.json
